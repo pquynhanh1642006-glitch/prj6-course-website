@@ -54,7 +54,12 @@ function MainLayout() {
             >
               Courses
             </NavLink>
-
+            <NavLink
+                to="/blog"
+                className={getNavClass}
+            >
+                Blog
+            </NavLink>
             <NavLink
               to="/learning"
               className={getNavClass}

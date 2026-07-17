@@ -14,6 +14,8 @@ import LessonPlayerPage from "./pages/LessonPlayerPage.jsx";
 import LoginPage from "./pages/LoginPage.jsx";
 import MyLearningPage from "./pages/MyLearningPage.jsx";
 import NotFoundPage from "./pages/NotFoundPage.jsx";
+import BlogPage from "./pages/BlogPage.jsx";
+import BlogDetailPage from "./pages/BlogDetailPage.jsx";
 
 import "./App.css";
 
@@ -38,7 +40,15 @@ function App() {
           path="courses/:courseId"
           element={<CourseDetailPage />}
         />
+        <Route
+          path="blog"
+          element={<BlogPage />}
+        />
 
+        <Route
+          path="blog/:blogId"
+          element={<BlogDetailPage />}
+        />
         <Route
           path="login"
           element={<LoginPage />}
