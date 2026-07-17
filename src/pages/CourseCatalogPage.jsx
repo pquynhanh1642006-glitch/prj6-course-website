@@ -1,50 +1,64 @@
-import { Link } from "react-router-dom";
-
-const courses = [
-  {
-    id: "react-basic",
-    title: "React Basic",
-    description: "Learn components, props, state and basic React concepts.",
-  },
-  {
-    id: "javascript-basic",
-    title: "JavaScript Basic",
-    description: "Learn variables, functions, arrays and objects.",
-  },
-  {
-    id: "html-css",
-    title: "HTML & CSS",
-    description: "Build responsive and modern web interfaces.",
-  },
-];
+import CourseGrid from "../components/organisms/CourseGrid";
+import { coursesMock } from "../data/coursesMock";
 
 function CourseCatalogPage() {
   return (
-    <section className="page">
-      <div className="page-heading">
-        <span className="eyebrow">Course catalog</span>
-        <h1>All Courses</h1>
-        <p>Choose a course and begin your learning journey.</p>
+    <section className="course-catalog">
+      <div className="course-catalog-banner">
+        <div>
+          <span className="course-catalog-label">Learn without limits</span>
+
+          <h1>Discover courses made for your future</h1>
+
+          <p>
+            Develop practical skills through courses created by experienced
+            instructors.
+          </p>
+        </div>
+
+        <div className="course-catalog-total">
+          <strong>{coursesMock.length}</strong>
+          <span>Available courses</span>
+        </div>
       </div>
 
-      <div className="course-grid">
-        {courses.map((course) => (
-          <article className="course-card" key={course.id}>
-            <div className="course-thumbnail">
-              <span>{course.title}</span>
-            </div>
+      <div className="course-catalog-heading">
+        <div>
+          <h2>Popular courses</h2>
+          <p>Choose a subject and start learning today.</p>
+        </div>
 
-            <div className="course-card-content">
-              <h2>{course.title}</h2>
-              <p>{course.description}</p>
-
-              <Link to={`/courses/${course.id}`} className="text-link">
-                View Course
-              </Link>
-            </div>
-          </article>
-        ))}
+        <button type="button" className="course-catalog-all-button">
+          View all
+        </button>
       </div>
+
+      <div className="course-catalog-filter">
+        <div className="course-search-box">
+          <input type="text" placeholder="Search by course name..." />
+          <button type="button" aria-label="Search courses">
+            Search
+          </button>
+        </div>
+
+        <select defaultValue="all">
+          <option value="all">All categories</option>
+          <option value="development">Development</option>
+          <option value="design">Design</option>
+          <option value="photography">Photography</option>
+          <option value="business">Business</option>
+          <option value="marketing">Marketing</option>
+        </select>
+
+        <select defaultValue="all">
+          <option value="all">All levels</option>
+          <option value="beginner">Beginner</option>
+          <option value="intermediate">Intermediate</option>
+          <option value="advanced">Advanced</option>
+        </select>
+      </div>
+
+      <CourseGrid courses={coursesMock} />
     </section>
   );
 }
