@@ -10,6 +10,7 @@ import LoginPage from "./pages/LoginPage.jsx";
 import AboutPage from "./pages/AboutPage.jsx";
 import NotFoundPage from "./pages/NotFoundPage.jsx";
 
+
 import "./App.css";
 
 function App() {
@@ -23,12 +24,13 @@ function App() {
         <Route path="courses/:courseId" element={<CourseDetailPage />} />
 
         <Route path="learning" element={<MyLearningPage />} />
-
+        <Route path="courses/:courseId" element={<CourseDetailPage />}
+/>
         <Route
           path="learning/:courseId/lessons/:lessonId"
           element={<LessonPlayerPage />}
         />
-
+        
         <Route path="login" element={<LoginPage />} />
 
         <Route path="about" element={<AboutPage />} />

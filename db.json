@@ -12,7 +12,8 @@
       "rating": 4.8,
       "reviews": 126,
       "oldPrice": 39,
-      "price": 0
+      "price": 0,
+      "description": "Learn React from the beginning. This course covers components, props, state, events and the basic structure of a modern React application."
     },
     {
       "id": "modern-ui-design",
@@ -26,7 +27,8 @@
       "rating": 4.9,
       "reviews": 94,
       "oldPrice": 69,
-      "price": 45
+      "price": 45,
+      "description": "Learn how to design clear, modern and user-friendly interfaces for web and mobile products."
     },
     {
       "id": "creative-photography",
@@ -40,7 +42,8 @@
       "rating": 4.7,
       "reviews": 78,
       "oldPrice": 35,
-      "price": 24
+      "price": 24,
+      "description": "Develop photography skills and learn how to communicate ideas through compelling visual stories."
     },
     {
       "id": "digital-business",
@@ -54,7 +57,8 @@
       "rating": 4.6,
       "reviews": 61,
       "oldPrice": 55,
-      "price": 39
+      "price": 39,
+      "description": "Understand digital business models and build practical strategies for online products and services."
     },
     {
       "id": "content-writing",
@@ -68,7 +72,8 @@
       "rating": 4.8,
       "reviews": 107,
       "oldPrice": 42,
-      "price": 0
+      "price": 0,
+      "description": "Improve your writing process and create useful content for websites, blogs and digital campaigns."
     },
     {
       "id": "advanced-marketing",
@@ -82,7 +87,159 @@
       "rating": 4.9,
       "reviews": 83,
       "oldPrice": 89,
-      "price": 59
+      "price": 59,
+      "description": "Plan, execute and evaluate advanced digital marketing campaigns across multiple channels."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "react-lesson-1",
+      "courseId": "react-foundation",
+      "title": "Introduction to React",
+      "description": "Overview of React and component-based development.",
+      "duration": "08:30",
+      "order": 1
+    },
+    {
+      "id": "react-lesson-2",
+      "courseId": "react-foundation",
+      "title": "Components and JSX",
+      "description": "Create reusable components and write JSX syntax.",
+      "duration": "14:20",
+      "order": 2
+    },
+    {
+      "id": "react-lesson-3",
+      "courseId": "react-foundation",
+      "title": "Props and State",
+      "description": "Understand component data and local state.",
+      "duration": "18:10",
+      "order": 3
+    },
+
+    {
+      "id": "design-lesson-1",
+      "courseId": "modern-ui-design",
+      "title": "UI Design Principles",
+      "description": "Learn the fundamental principles of user interface design.",
+      "duration": "10:15",
+      "order": 1
+    },
+    {
+      "id": "design-lesson-2",
+      "courseId": "modern-ui-design",
+      "title": "Color and Typography",
+      "description": "Use color systems and typography effectively.",
+      "duration": "16:40",
+      "order": 2
+    },
+    {
+      "id": "design-lesson-3",
+      "courseId": "modern-ui-design",
+      "title": "Building a Design System",
+      "description": "Create reusable UI components and design rules.",
+      "duration": "20:05",
+      "order": 3
+    },
+
+    {
+      "id": "photo-lesson-1",
+      "courseId": "creative-photography",
+      "title": "Camera and Composition",
+      "description": "Learn basic camera settings and composition techniques.",
+      "duration": "11:25",
+      "order": 1
+    },
+    {
+      "id": "photo-lesson-2",
+      "courseId": "creative-photography",
+      "title": "Lighting Techniques",
+      "description": "Use natural and artificial light in photography.",
+      "duration": "15:35",
+      "order": 2
+    },
+    {
+      "id": "photo-lesson-3",
+      "courseId": "creative-photography",
+      "title": "Visual Storytelling",
+      "description": "Create meaningful stories through a sequence of images.",
+      "duration": "17:50",
+      "order": 3
+    },
+
+    {
+      "id": "business-lesson-1",
+      "courseId": "digital-business",
+      "title": "Digital Business Models",
+      "description": "Explore common online business models.",
+      "duration": "12:10",
+      "order": 1
+    },
+    {
+      "id": "business-lesson-2",
+      "courseId": "digital-business",
+      "title": "Customer Value Proposition",
+      "description": "Define the value your digital product provides.",
+      "duration": "14:45",
+      "order": 2
+    },
+    {
+      "id": "business-lesson-3",
+      "courseId": "digital-business",
+      "title": "Digital Growth Strategy",
+      "description": "Build a practical growth plan for an online business.",
+      "duration": "19:20",
+      "order": 3
+    },
+
+    {
+      "id": "writing-lesson-1",
+      "courseId": "content-writing",
+      "title": "Understanding Your Audience",
+      "description": "Identify reader needs and communication goals.",
+      "duration": "09:40",
+      "order": 1
+    },
+    {
+      "id": "writing-lesson-2",
+      "courseId": "content-writing",
+      "title": "Writing Clear Headlines",
+      "description": "Create clear and attractive headlines.",
+      "duration": "13:15",
+      "order": 2
+    },
+    {
+      "id": "writing-lesson-3",
+      "courseId": "content-writing",
+      "title": "Editing and Publishing",
+      "description": "Improve drafts and prepare content for publication.",
+      "duration": "16:30",
+      "order": 3
+    },
+
+    {
+      "id": "marketing-lesson-1",
+      "courseId": "advanced-marketing",
+      "title": "Campaign Planning",
+      "description": "Define campaign objectives, audience and channels.",
+      "duration": "15:10",
+      "order": 1
+    },
+    {
+      "id": "marketing-lesson-2",
+      "courseId": "advanced-marketing",
+      "title": "Performance Advertising",
+      "description": "Plan and optimize paid digital advertising.",
+      "duration": "21:25",
+      "order": 2
+    },
+    {
+      "id": "marketing-lesson-3",
+      "courseId": "advanced-marketing",
+      "title": "Campaign Measurement",
+      "description": "Measure campaign results with relevant metrics.",
+      "duration": "18:45",
+      "order": 3
     }
   ]
 }
