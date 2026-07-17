@@ -1,0 +1,88 @@
+{
+  "courses": [
+    {
+      "id": "react-foundation",
+      "title": "React Foundation: Build Your First Web App",
+      "instructor": "Emma Richardson",
+      "thumbnail": "/images/course-1.jpg",
+      "category": "Development",
+      "level": "Beginner",
+      "duration": "4 Weeks",
+      "students": 438,
+      "rating": 4.8,
+      "reviews": 126,
+      "oldPrice": 39,
+      "price": 0
+    },
+    {
+      "id": "modern-ui-design",
+      "title": "Modern UI Design for Digital Products",
+      "instructor": "Sophia Carter",
+      "thumbnail": "/images/course-2.jpg",
+      "category": "Design",
+      "level": "Intermediate",
+      "duration": "6 Weeks",
+      "students": 286,
+      "rating": 4.9,
+      "reviews": 94,
+      "oldPrice": 69,
+      "price": 45
+    },
+    {
+      "id": "creative-photography",
+      "title": "Creative Photography and Visual Storytelling",
+      "instructor": "Daniel Wilson",
+      "thumbnail": "/images/course-3.jpg",
+      "category": "Photography",
+      "level": "Beginner",
+      "duration": "3 Weeks",
+      "students": 315,
+      "rating": 4.7,
+      "reviews": 78,
+      "oldPrice": 35,
+      "price": 24
+    },
+    {
+      "id": "digital-business",
+      "title": "Digital Business Strategy for Beginners",
+      "instructor": "Olivia Martin",
+      "thumbnail": "/images/course-4.jpg",
+      "category": "Business",
+      "level": "Intermediate",
+      "duration": "5 Weeks",
+      "students": 204,
+      "rating": 4.6,
+      "reviews": 61,
+      "oldPrice": 55,
+      "price": 39
+    },
+    {
+      "id": "content-writing",
+      "title": "Professional Content Writing Essentials",
+      "instructor": "Michael Anderson",
+      "thumbnail": "/images/course-5.jpg",
+      "category": "Writing",
+      "level": "Beginner",
+      "duration": "4 Weeks",
+      "students": 367,
+      "rating": 4.8,
+      "reviews": 107,
+      "oldPrice": 42,
+      "price": 0
+    },
+    {
+      "id": "advanced-marketing",
+      "title": "Advanced Digital Marketing Campaigns",
+      "instructor": "Grace Thompson",
+      "thumbnail": "/images/course-6.jpg",
+      "category": "Marketing",
+      "level": "Advanced",
+      "duration": "8 Weeks",
+      "students": 192,
+      "rating": 4.9,
+      "reviews": 83,
+      "oldPrice": 89,
+      "price": 59
+    }
+  ]
+}
