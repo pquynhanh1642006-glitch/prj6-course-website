@@ -1296,3 +1296,276 @@
     grid-column: 2;
   }
 }
+/* ==================================
+   PRJ6.50 - FAQs and Comment Form
+================================== */
+
+.course-extra-grid {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.course-faq-section,
+.comment-form-section {
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #e5e9ec;
+  border-radius: 17px;
+}
+
+.course-extra-heading {
+  margin-bottom: 24px;
+}
+
+.course-extra-heading > span {
+  color: #f27830;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.course-extra-heading h2 {
+  margin: 8px 0 8px;
+  color: #273039;
+  font-size: 26px;
+}
+
+.course-extra-heading p {
+  margin: 0;
+  color: #788189;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* FAQs */
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-item {
+  overflow: hidden;
+  background: #f8fafb;
+  border: 1px solid #e7ebee;
+  border-radius: 11px;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.faq-item-open {
+  background: #fff8f3;
+  border-color: #f1aa7c;
+}
+
+.faq-question {
+  width: 100%;
+  min-height: 61px;
+  padding: 15px 17px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  color: #303940;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.faq-item-open .faq-question {
+  color: #e56720;
+}
+
+.faq-arrow {
+  width: 29px;
+  height: 29px;
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  background: #25313a;
+  border-radius: 50%;
+  font-size: 13px;
+}
+
+.faq-item-open .faq-arrow {
+  background: #f27830;
+}
+
+.faq-answer {
+  padding: 0 17px 17px;
+}
+
+.faq-answer p {
+  margin: 0;
+  color: #6c767e;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.faq-status {
+  min-height: 180px;
+  padding: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: #758089;
+  background: #f8fafb;
+  border-radius: 11px;
+  text-align: center;
+}
+
+.faq-status-error {
+  color: #aa3939;
+  background: #fff7f7;
+}
+
+.faq-status button {
+  margin-top: 13px;
+  padding: 9px 20px;
+  color: #ffffff;
+  background: #f27830;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* Comment form */
+
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.comment-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.comment-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.comment-field label {
+  color: #303940;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.comment-field input,
+.comment-field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  color: #313a41;
+  background: #f8fafb;
+  border: 1px solid #dfe4e7;
+  border-radius: 8px;
+  outline: none;
+  resize: vertical;
+}
+
+.comment-field input {
+  height: 46px;
+}
+
+.comment-field input:focus,
+.comment-field textarea:focus {
+  background: #ffffff;
+  border-color: #f27830;
+}
+
+.comment-error-message {
+  color: #bf3c3c;
+  font-size: 11px;
+}
+
+.remember-comment-user {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #68737b;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.remember-comment-user input {
+  width: 16px;
+  height: 16px;
+  accent-color: #f27830;
+}
+
+.comment-submit-button {
+  width: fit-content;
+  min-width: 145px;
+  min-height: 43px;
+  padding: 0 22px;
+  color: #ffffff;
+  background: #f27830;
+  border: none;
+  border-radius: 23px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.comment-submit-button:hover:not(:disabled) {
+  background: #db6424;
+}
+
+.comment-submit-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.comment-submit-error,
+.comment-submit-success {
+  margin: 0;
+  padding: 11px 13px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.comment-submit-error {
+  color: #a93838;
+  background: #fff0f0;
+}
+
+.comment-submit-success {
+  color: #287545;
+  background: #eaf8ef;
+}
+
+@media (max-width: 950px) {
+  .course-extra-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .course-faq-section,
+  .comment-form-section {
+    padding: 22px 17px;
+  }
+
+  .comment-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .comment-submit-button {
+    width: 100%;
+  }
+}

@@ -242,4 +242,33 @@
       "order": 3
     }
   ]
+  ,
+"faqs": [
+  {
+    "id": "faq-1",
+    "question": "How do I access the course after enrolling?",
+    "answer": "After enrolling, open My Learning and select the course you want to continue."
+  },
+  {
+    "id": "faq-2",
+    "question": "Can I study this course on a mobile device?",
+    "answer": "Yes. The course interface is responsive and can be used on desktop, tablet and mobile devices."
+  },
+  {
+    "id": "faq-3",
+    "question": "Do I receive a certificate after completing the course?",
+    "answer": "A completion certificate will be available after you finish all required lessons."
+  },
+  {
+    "id": "faq-4",
+    "question": "Can I watch the lessons again?",
+    "answer": "Yes. You can review completed lessons at any time from your learning dashboard."
+  },
+  {
+    "id": "faq-5",
+    "question": "What should I do if a lesson does not load?",
+    "answer": "Check your internet connection and refresh the lesson. Contact support if the problem continues."
+  }
+],
+"comments": []
 }
