@@ -45,3 +45,11 @@ npm run dev
 ## Author
 
 Phạm Quỳnh Anh
+
+## Live Demo
+
+https://prj6-course-website.vercel.app/
+
+## Screenshot
+
+![Home](./screenshots/home.png)
